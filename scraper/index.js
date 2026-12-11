@@ -284,11 +284,14 @@ function parsePositionCards(html, base = scraperConfig.sources.positions) {
   const jobs = [];
   const seen = new Set();
 
-  $("li.pos-card").each((_, el) => {
+  // The card used to be <li class="pos-card" id="pos_N">; since Dec 2026 it is
+  // <li id="pos_NN"><article class="pos-card" id="pos_N">. Match the class on
+  // any element and take the card's own id, falling back to its <li>.
+  $(".pos-card").each((_, el) => {
     const $el = $(el);
     $el.find(".title br").replaceWith(" ");
     const title = cleanTitle($el.find(".title").first().text());
-    const id = $el.attr("id");
+    const id = $el.attr("id") || $el.closest("li[id]").attr("id");
     if (!title || !id) return;
     const url = `${page}#${id}`;
     if (seen.has(url)) return;
