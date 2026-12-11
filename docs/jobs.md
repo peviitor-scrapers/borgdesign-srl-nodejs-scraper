@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 5, STR ING. ŞTEFAN HEPITEŞ, NR.16A, PARTER |
 | Website | [https://www.borgdesign.ro](https://www.borgdesign.ro) |
 | Careers | [https://jobs.borgdesign.ro/](https://jobs.borgdesign.ro/) |
-| Last Scraped | 2026-12-09 |
+| Last Scraped | 2026-12-11 |
 
 ## Current Job Listings (8)
 
-_Generated: 2026-12-09T20:07:59.044Z_
+_Generated: 2026-12-11T22:58:51.506Z_
 
 ### Senior Web Developer
 
