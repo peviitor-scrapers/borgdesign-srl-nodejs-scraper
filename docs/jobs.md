@@ -14,7 +14,7 @@
 
 ## Current Job Listings (8)
 
-_Generated: 2026-12-16T01:59:26.949Z_
+_Generated: 2026-12-16T16:48:25.022Z_
 
 ### Senior Web Developer
 
